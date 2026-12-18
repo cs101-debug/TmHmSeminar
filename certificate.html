@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Certificate | Certificate Claim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell certificate-shell">
+    <nav class="top-nav" aria-label="Page navigation"><a class="back-link" href="name.html">← Edit name</a><span class="step-label">STEP 2 OF 2</span></nav>
+    <section class="certificate-heading">
+      <p class="eyebrow">YOUR CERTIFICATE IS READY</p>
+      <h1>Congratulations!</h1>
+      <p class="intro">Please review your name below. You can download your certificate as a PNG image or PDF file.</p>
+    </section>
+    <section class="certificate-frame" aria-label="Certificate preview">
+      <canvas id="certificateCanvas" width="2048" height="1448" aria-label="Personalized certificate"></canvas>
+    </section>
+    <p id="certificateError" class="error-message centered" role="alert"></p>
+    <div class="download-row">
+      <button type="button" id="downloadPng" class="button button-primary">Download PNG <span aria-hidden="true">↓</span></button>
+      <button type="button" id="downloadPdf" class="button button-outline">Download PDF <span aria-hidden="true">↓</span></button>
+    </div>
+    <p class="download-note">For the best result, use the PDF version when printing.</p>
+    <div class="restart-row"><a href="index.html" id="startOver" class="back-link">Return to welcome page</a></div>
+    <footer class="site-footer">Thank you. We hope you enjoy your certificate!</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enter Your Name | Certificate Claim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell form-shell">
+    <nav class="top-nav" aria-label="Page navigation"><a class="back-link" href="index.html">← Back to welcome</a><span class="step-label">STEP 1 OF 2</span></nav>
+    <section class="form-card">
+      <div class="step-number">01</div>
+      <p class="eyebrow">PERSONAL INFORMATION</p>
+      <h1>Enter your full name</h1>
+      <p class="intro">Type your name as you want it to appear on your certificate. Please check the spelling before continuing.</p>
+      <form id="nameForm" novalidate>
+        <label for="fullName">Full name</label>
+        <input id="fullName" name="fullName" type="text" maxlength="80" placeholder="e.g. Juan Dela Cruz" autocomplete="name" required>
+        <p class="input-hint">Use your complete name, including your first and last name.</p>
+        <p id="formError" class="error-message" role="alert"></p>
+        <button class="button button-primary button-full" type="submit">Receive Certificate <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+    <footer class="site-footer">Your information is used only to create your certificate in this browser.</footer>
+  </main>
+</body>
+</html>
