@@ -8,7 +8,7 @@ const CANVAS_HEIGHT = 1448;
 // Name placement for the supplied certificate image. Adjust these values only
 // if the certificate background is replaced with a different design.
 const NAME_CENTER_X = 1024;
-const NAME_CENTER_Y = 600;
+const NAME_CENTER_Y = 650;
 const MAX_NAME_WIDTH = 1120;
 const START_FONT_SIZE = 142;
 const MIN_FONT_SIZE = 54;
